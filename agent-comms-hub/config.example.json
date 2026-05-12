@@ -1,0 +1,15 @@
+{
+  "history_file": "./agent_comms_history.jsonl",
+  "acp_peers": [{"name": "echo", "url": "http://localhost:9999"}],
+  "a2a_peers": [{"name": "planner", "url": "http://localhost:9998"}],
+  "mcp_servers": [{"name": "tools", "url": "http://localhost:9997"}],
+  "ap2_merchants": [{"name": "demo-merchant", "url": "http://localhost:9996"}],
+  "x402_services": [{"name": "demo-api", "url": "http://localhost:9995/protected"}],
+  "financial_policy": {
+    "simulation_only": true,
+    "require_human_approval": true,
+    "max_amount": 25.0,
+    "allowed_currencies": ["USD", "USDC"],
+    "allowed_merchants": ["demo-merchant", "demo-api"]
+  }
+}

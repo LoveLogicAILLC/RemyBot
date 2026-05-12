@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-comms-hub"
+version = "0.3.0"
+description = "Multi-protocol agent communication hub with ACP, A2A, MCP, AP2, x402, GUI, TUI, CLI, API, and auditable history."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+agent-comms-hub = "agent_comms_hub.main:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_comms_hub*"]
